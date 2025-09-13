@@ -21,4 +21,16 @@ Ways to overcome-
 Use multi-stage builds to separate build & runtime.
 Use Distroless images instead of Ubuntu.
 
+4. Secrets Management
+ Developers hardcode credentials in Dockerfiles or env variables.
+Ways to overcome:
+Use Docker secrets (Swarm mode), or external services like AWS Secrets Manager / HashiCorp Vault.
+Never commit .env files to Git.
+
+5. Compatibility Issues
+Works on local → breaks in prod due to env differences.
+Ways to overcome
+Use Docker Compose to replicate multi-service stacks.
+Define infrastructure as code (Terraform, Ansible) for consistency.
+Use staging environments before prod.
 
